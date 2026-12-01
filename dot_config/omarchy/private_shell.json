@@ -1,20 +1,44 @@
 {
+  "version": 1,
+   "idle": {
+      "lock": 300,
+      "screensaver": 150
+    },
   "bar": {
-    "centerAnchor": "omarchy.clock",
+    "position": "top",
+    "background": "glassy",
     "layout": {
-      "center": [
+      "left": [
+        {
+          "id": "omarchy.menu"
+        },
+        {
+          "activeStyle": "subtle",
+          "density": "normal",
+          "hideEmpty": true,
+          "iconStyle": "color",
+          "id": "tornikegomareli.spaces",
+          "labelStyle": "number",
+          "pillBackground": true,
+          "showApps": "all"
+        }
+      ],
+      "centerBegin": [
         {
           "id": "omarchy.indicators"
-        },
-        {
-          "id": "omarchy.elsewhen",
-          "zones": "New York|America/New_York, London|Europe/London, Dubai|Asia/Dubai, Tokyo|Asia/Tokyo, Los Angeles|America/Los_Angeles"
-        },
+        }
+      ],
+      "center": [
         {
           "id": "omarchy.clock",
-          "format": "HH:mm",
+          "format": "dddd HH:mm",
           "formatAlt": "d MMMM 'W'ww yyyy",
           "verticalFormat": "HH\n—\nmm"
+        }
+      ],
+      "centerEnd": [
+        {
+          "id": "omarchy.eslewhen"
         },
         {
           "id": "omarchy.keyboard-layout"
@@ -26,24 +50,18 @@
           "id": "omarchy.system-update"
         }
       ],
-      "left": [
-        {
-          "id": "omarchy.menu"
-        },
-        {
-          "id": "tornikegomareli.spaces",
-          "density": "normal",
-          "iconStyle": "color",
-          "showApps": "all",
-          "labelStyle": "number",
-          "activeStyle": "subtle",
-          "pillBackground": true,
-          "hideEmpty": true
-        }
-      ],
       "right": [
         {
           "id": "omarchy.tray"
+        },
+        {
+          "id": "omarchy-camera"
+        },
+        {
+          "id": "omarchy-agents"
+        },
+        {
+          "id": "omarchy.mv7plus"
         },
         {
           "id": "omarchy.tailscale"
@@ -72,19 +90,25 @@
         {
           "id": "jankeesvw.notification-center"
         }
-      ]
-    },
-    "position": "top",
-    "transparent": false
+      ],
+      "tray": []
+    }
   },
-  "idle": {
-    "lock": 300,
-    "screensaver": 150
+  "dock": {
+    "position": "bottom",
+    "pinned": [
+      "omarchy-browser",
+      "omarchy-terminal",
+      "omacalc",
+      "omawrite",
+      "hype",
+      "monologue",
+      "cliamp"
+    ]
   },
-  "plugins": [
+   "plugins": [
     {
       "id": "typecraft.omacast"
     }
-  ],
-  "version": 1
+  ]
 }
