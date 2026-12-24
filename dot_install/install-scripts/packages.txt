@@ -24,7 +24,7 @@ winetricks
 localsend                           # Cross-plaform alternative to Airdrop
 networkmanager                      # connection manager and user applications
 networkmanager-openvpn
-network-manager-applet              # applet for managing network connections
+knetwork-manager-applet              # applet for managing network connections
 syncthing                           # open source continous replication
 openvpn
 tailscale
@@ -166,7 +166,7 @@ thunderbird                         # an email client
 arch-wiki-docs                      # offline version of the AUR
 baobab                              # a disk usage analyzer
 bleachbit                           # cleans files to free disk space
-clonezilla                          # ncurses partition and disk imaging clone
+# clonezilla                          # ncurses partition and disk imaging clone
 dunst                               # suckless notification system
 fwupd                               # firmware update manager
 gparted                             # parition magic clone
@@ -175,7 +175,7 @@ nwg-displays
 nwg-look
 parted
 pamixer                             # command-line audio interface
-solaar                              # linux device manager for Logitech devices
+# solaar                            # Replaced by openlogi. linux device manager for Logitech devices
 ufw                                 # uncomplicated firewall
 waybar
 yad

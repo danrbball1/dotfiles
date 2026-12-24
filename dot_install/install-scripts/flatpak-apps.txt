@@ -1,6 +1,4 @@
-io.github.kolunmi.Bazaar
 com.rafaelmardojai.Blanket
-com.usebottles.bottles
 io.github.dvlv.boxbuddyrs
 org.gnome.Boxes
 io.github.maniacx.BudsLink
@@ -15,7 +13,6 @@ org.gimp.GIMP
 org.onlyoffice.desktopeditors
 io.github.flattool.Ignition
 no.mifi.losslesscut
-com.google.Chrome
 net.lutris.Lutris
 io.missioncenter.MissionCenter
 org.mixxx.Mixxx
@@ -32,4 +29,7 @@ io.github.flattool.Warehouse
 app.zen_browser.zen
 
 # Uninstalled 
+# io.github.kolunmi.Bazaar
+# com.usebottles.bottles
+# com.google.Chrome
 # com.valvesoftware.Steam

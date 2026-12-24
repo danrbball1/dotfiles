@@ -3,6 +3,7 @@ brave-bin                           # Web browser that blocks ads and tracker by
 brave-origin-bin                    # The minimalist browser from the makers of Brave (
 gallery-dl                          # Command-line program to download image-galleries and collections from several image hosting sites 
 mintstick-git                       # USB image writer
+openlogi                            # LogicTech Mouse Customization
 pacfinder                           # dependcy tree visualizer
 shelly-bin                          # A modern Arch package manager
 

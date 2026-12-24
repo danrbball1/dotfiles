@@ -1,26 +1,13 @@
 {
-  "version": 1,
-   "idle": {
-      "lock": 300,
-      "screensaver": 150
-    },
   "bar": {
-    "position": "top",
-    "background": "glassy",
+    "background": "none",
     "layout": {
-      "left": [
+      "center": [
         {
-          "id": "omarchy.menu"
-        },
-        {
-          "activeStyle": "subtle",
-          "density": "normal",
-          "hideEmpty": true,
-          "iconStyle": "color",
-          "id": "tornikegomareli.spaces",
-          "labelStyle": "number",
-          "pillBackground": true,
-          "showApps": "all"
+          "format": "dddd HH:mm",
+          "formatAlt": "d MMMM 'W'ww yyyy",
+          "id": "omarchy.clock",
+          "verticalFormat": "HH\n—\nmm"
         }
       ],
       "centerBegin": [
@@ -28,20 +15,9 @@
           "id": "omarchy.indicators"
         }
       ],
-      "center": [
-        {
-          "id": "omarchy.clock",
-          "format": "dddd HH:mm",
-          "formatAlt": "d MMMM 'W'ww yyyy",
-          "verticalFormat": "HH\n—\nmm"
-        }
-      ],
       "centerEnd": [
         {
           "id": "omarchy.eslewhen"
-        },
-        {
-          "id": "omarchy.keyboard-layout"
         },
         {
           "id": "omarchy.weather"
@@ -50,9 +26,31 @@
           "id": "omarchy.system-update"
         }
       ],
+      "left": [
+        {
+          "id": "omarchy.menu"
+        },
+        {
+          "id": "tornikegomareli.spaces",
+          "activeStyle": "subtle",
+          "density": "normal",
+          "hideEmpty": true,
+          "iconHighlight": "tile",
+          "iconStyle": "color",
+          "labelStyle": "number",
+          "pillBackground": true,
+          "pillHeight": 0,
+          "showApps": "all",
+          "pillBorder": false,
+          "pillShape": "auto"
+        }
+      ],
       "right": [
         {
           "id": "omarchy.tray"
+        },
+        {
+          "id": "omarchy.bluetooth"
         },
         {
           "id": "omarchy-camera"
@@ -64,38 +62,37 @@
           "id": "omarchy.mv7plus"
         },
         {
-          "id": "omarchy.tailscale"
-        },
-        {
-          "id": "omaplug"
-        },
-        {
-          "id": "skuthus.shell-font"
-        },
-        {
-          "id": "omarchy.bluetooth"
-        },
-        {
           "id": "omarchy.network"
         },
         {
           "id": "omarchy.audio"
         },
         {
-          "id": "omarchy.monitor"
+          "id": "omarchy.power"
         },
         {
-          "id": "omarchy.power"
+          "id": "io.github.fross100.omaplug"
         },
         {
           "id": "jankeesvw.notification-center"
         }
       ],
-      "tray": []
-    }
+      "tray": [
+        {
+          "id": "omarchy.tailscale"
+        },
+        {
+          "id": "skuthus.shell-font"
+        },
+        {
+          "id": "omarchy.monitor"
+        }
+      ]
+    },
+    "position": "top"
   },
   "dock": {
-    "position": "bottom",
+    "background": "glassy",
     "pinned": [
       "omarchy-browser",
       "omarchy-terminal",
@@ -104,11 +101,27 @@
       "hype",
       "monologue",
       "cliamp"
-    ]
+    ],
+    "position": "bottom",
+    "visibility": "hidden"
   },
-   "plugins": [
+  "idle": {
+    "lock": 300,
+    "screensaver": 150
+  },
+  "plugins": [
     {
       "id": "typecraft.omacast"
     }
+  ],
+  "version": 1,
+  "disabledPlugins": [
+    "omarchy.fingerprint",
+    "omarchy.emojis",
+    "omarchy.wifiqr",
+    "omarchy.speedtest",
+    "omarchy.disk-speedtest",
+    "omarchy.local-models",
+    "omarchy.reminders"
   ]
 }
